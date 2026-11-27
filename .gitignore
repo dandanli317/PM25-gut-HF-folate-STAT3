@@ -1,0 +1,15 @@
+# trajectories belong in the Zenodo record, not here (each md.xtc is ~327 MB,
+# above GitHub's 100 MB per-file limit)
+*.xtc
+*.trr
+*.edr
+*.tpr
+*.gro
+*.cpt
+*.log
+
+# transient
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
